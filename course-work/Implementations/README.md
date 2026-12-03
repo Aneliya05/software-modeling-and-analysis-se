@@ -23,7 +23,7 @@
 
 ## Съдържание на папката
 
-* `Диаграми` — Концептуална (Chen), логическа (Crow's Foot) и Data Warehouse (UML) диаграми (`.drawio` и `.png`).
+* Диаграми: Концептуална (Chen), логическа (Crow's Foot) и Data Warehouse (UML) диаграми (`.drawio` и `.png`).
 * `Db.sql` — Създаване на базата `SuperDocDb`, таблиците, функцията, процедурата и тригера.
 * `DataInsert.sql` — Попълване на оперативната база с тестови данни.
 * `DataWarehouse.sql` — Създаване на `SuperDocDataWarehouse` и прехвърляне (ETL) на данните от `SuperDocDb`.
